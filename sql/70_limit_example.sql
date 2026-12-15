@@ -1,0 +1,9 @@
+-- OPTIONAL WRITE OPERATION. Do not execute as part of read-only monitoring.
+-- The following example changes a per-user limit and can block requests.
+-- Confirm permissions, account/role, scope, and intended cap first.
+--
+-- SET target_user = CURRENT_USER();
+-- ALTER USER IDENTIFIER($target_user)
+--   SET CORTEX_CODE_SNOWSIGHT_DAILY_EST_CREDIT_LIMIT_PER_USER = 20;
+--
+-- See current Snowflake docs for quotas covering Desktop, CLI, and CoCo.
